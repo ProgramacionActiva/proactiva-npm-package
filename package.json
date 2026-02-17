@@ -1,0 +1,20 @@
+{
+  "name": "proactiva-npm-package",
+  "version": "1.0.0",
+  "description": "Proactiva NPM Package Challenge",
+  "main": "index.js",
+    "bin": {
+    "learnjavascript-online-npm": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+    "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ProgramacionActiva/proactiva-npm-package.git"
+  },
+  "homepage": "https://github.com/ProgramacionActiva/proactiva-npm-package#readme",
+  "author": "Programacion Activa",
+  "license": "ISC",
+  "type": "commonjs"
+}
