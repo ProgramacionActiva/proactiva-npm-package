@@ -1,5 +1,5 @@
-# Proactiva NPM Package
+# Programacion Activa NPM Package
 
-A simple npm package for practice purposes.
+Paquete de practica para curso de Javascript.
 
-For https://programacionactiva.com
+Para https://programacionactiva.com
