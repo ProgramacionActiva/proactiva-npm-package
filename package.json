@@ -1,7 +1,7 @@
 {
   "name": "proactiva-npm-package",
   "version": "1.0.0",
-  "description": "Proactiva NPM Package Challenge",
+  "description": "Proactiva NPM Package",
   "main": "index.js",
     "bin": {
     "learnjavascript-online-npm": "./index.js"
